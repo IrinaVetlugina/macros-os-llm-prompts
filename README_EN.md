@@ -23,7 +23,7 @@ Turns any LLM into a strict structural auditor: exposes hidden passive voice ("E
 ## 1. REPOSITORY FILE MAP
 
 ### Core Specification (Base Layer)
-1. **[`case-filter-v1.3-en.md`](./case-filter-v1.3-en.md)** ([`Русский`](./padezhny-filtr-v1.3.md)) — **Case Filter v1.3**: compact specification of The Dated Record Method / Semantic Role Logic (`E = Ω(T) ⟿ σ(O)`, chair laws, and the 18-cell failure taxonomy).
+1. **[`case-filter-v1.3-en.md`](./case-filter-v1.3-en.md)** ([`Русский`](./padezhny-filtr-v1.3.md)) — **Case Filter v1.3**: compact specification of The Dated Record Method / Semantic Role Logic (`Ω(T) —[ акт σ(O) ]→ E ∈ σ(O)`, chair laws, and the 18-cell failure taxonomy).
 
 ### MACRO-OS Prompt Builds (3 Best Editions Without Duplicates)
 2. **[`macro-os-v9.5-complete-en.md`](./macro-os-v9.5-complete-en.md)** ([`Русский`](./macro-os-v9.5-complete.md)) — **"The Complete Four-Contour Console" (Standalone, 1-File Setup)**:
